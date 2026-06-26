@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#020713">
+  <meta name="description" content="Portfólio FORTECH - Software, inteligência artificial e automação.">
+  <title>Portfólio | FORTECH</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="portfolio-page">
+  <canvas id="neural-network" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <main class="portfolio-shell">
+    <nav class="portfolio-nav" aria-label="Navegação do portfólio">
+      <a class="mini-brand" href="index.html" aria-label="Voltar para a página inicial">
+        <img src="logo.jpeg" alt="FORTECH">
+      </a>
+      <a class="back-link" href="index.html"><span aria-hidden="true">&#8592;</span> Voltar ao início</a>
+    </nav>
+
+    <section id="portfolio" class="portfolio-section standalone" aria-labelledby="portfolio-title">
+      <div class="section-heading">
+        <p class="section-kicker">Portfólio FORTECH</p>
+        <h1 id="portfolio-title">Tecnologia aplicada<br><strong>a resultados reais.</strong></h1>
+        <p>Conheça algumas das soluções que desenvolvemos para conectar estratégia, tecnologia e crescimento.</p>
+      </div>
+
+      <div class="portfolio-filters" role="group" aria-label="Filtrar projetos">
+        <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Todos</button>
+        <button class="filter-button" type="button" data-filter="software" aria-pressed="false">Software</button>
+        <button class="filter-button" type="button" data-filter="ai" aria-pressed="false">IA</button>
+        <button class="filter-button" type="button" data-filter="automation" aria-pressed="false">Automação</button>
+      </div>
+
+      <div class="portfolio-grid">
+        <article class="project-card" data-category="ai">
+          <div class="project-visual visual-ai" aria-hidden="true">
+            <div class="ai-core"><span></span><span></span><span></span></div>
+            <i class="orbit orbit-one"></i><i class="orbit orbit-two"></i>
+            <b class="node n1"></b><b class="node n2"></b><b class="node n3"></b><b class="node n4"></b>
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>Inteligência Artificial</span><small>01</small></div>
+            <h2>Assistente Inteligente</h2>
+            <p>Atendimento automatizado, busca contextual e respostas precisas integradas à operação.</p>
+            <ul><li>IA generativa</li><li>Integrações</li></ul>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="software">
+          <div class="project-visual project-visual-image">
+            <img src="dashpro.jpeg" alt="DashPro Business - Gestão inteligente. Resultados reais.">
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>Sistema de Gestão Empresarial</span><small>02</small></div>
+            <h2>DashPro Business</h2>
+            <p>Sistema administrativo com gestão de clientes, produtos, estoque, pedidos, relatórios, usuários, integração com WhatsApp e automações para CSV/Excel e PDFs.</p>
+            <ul><li>React + Vite</li><li>FastAPI</li><li>Supabase</li><li>WhatsApp</li></ul>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="software">
+          <div class="project-visual project-visual-image">
+            <img src="fortal.png" alt="Fortal Store - loja online de roupas de time.">
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>E-commerce Esportivo</span><small>03</small></div>
+            <h2>Fortal Store</h2>
+            <p>Loja online para venda de roupas de time, com vitrine digital, catálogo de produtos, pedidos e experiência de compra responsiva.</p>
+            <ul><li>E-commerce</li><li>Catálogo</li><li>Checkout</li><li>Mobile</li></ul>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="automation">
+          <div class="project-visual project-visual-image">
+            <img src="chat.png" alt="Chat Empresa conectado ao Power BI com automação n8n.">
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>Chat Analítico + Automação</span><small>04</small></div>
+            <h2>Chat Empresa</h2>
+            <p>Chat conectado ao Power BI que consulta indicadores em tempo real e entrega respostas em segundos com automações via n8n.</p>
+            <ul><li>Power BI</li><li>n8n</li><li>IA</li><li>Dados em tempo real</li></ul>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="automation">
+          <div class="project-visual visual-automation" aria-hidden="true">
+            <div class="flow-node flow-a">01</div><span class="flow-line line-a"></span>
+            <div class="flow-node flow-b">02</div><span class="flow-line line-b"></span>
+            <div class="flow-node flow-c">03</div><i class="flow-pulse"></i>
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>Automação</span><small>05</small></div>
+            <h2>Fluxos Automatizados</h2>
+            <p>Processos conectados para reduzir tarefas repetitivas e acelerar rotinas críticas.</p>
+            <ul><li>Workflows</li><li>APIs</li></ul>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="software">
+          <div class="project-visual visual-platform" aria-hidden="true">
+            <div class="device desktop"><span></span><i></i><b></b></div>
+            <div class="device phone"><span></span><i></i></div><em class="platform-glow"></em>
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>Plataformas Digitais</span><small>06</small></div>
+            <h2>Experiência Multiplataforma</h2>
+            <p>Sistemas responsivos pensados para entregar simplicidade em qualquer dispositivo.</p>
+            <ul><li>UX/UI</li><li>Cloud</li></ul>
+          </div>
+        </article>
+      </div>
+
+      <a class="portfolio-cta" data-link="contact" href="#" target="_blank" rel="noopener noreferrer">
+        <span><small>Tem um projeto em mente?</small><strong>Vamos construir juntos.</strong></span>
+        <b aria-hidden="true">&#8599;</b>
+      </a>
+    </section>
+
+    <footer class="portfolio-footer">
+      <span class="status-dot" aria-hidden="true"></span>
+      <p>FORTECH · Soluções inteligentes para desafios reais.</p>
+      <span class="status-dot" aria-hidden="true"></span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
